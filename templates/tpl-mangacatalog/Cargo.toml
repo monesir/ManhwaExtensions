@@ -1,0 +1,12 @@
+[package]
+name = "tpl-mangacatalog"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+manhwa-ext-sdk = { path = "../../crates/ext-sdk" }
+manhwa-ext-multisrc = { path = "../../crates/multisrc" }

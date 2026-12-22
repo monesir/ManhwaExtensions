@@ -1,0 +1,1243 @@
+[
+  {
+    "id": "en.akazascans",
+    "name": "Akaza Scans",
+    "lang": "en",
+    "base_url": "https://akazascans.org",
+    "version_code": 0,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "mangathemesia",
+    "settings": {}
+  },
+  {
+    "id": "en.aquamanga",
+    "name": "Aqua Manga",
+    "lang": "en",
+    "base_url": "https://aquamanga.io",
+    "version_code": 19,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "madara",
+    "settings": {}
+  },
+  {
+    "id": "en.arenascans",
+    "name": "Arena Scans",
+    "lang": "en",
+    "base_url": "https://arenascan.com",
+    "version_code": 0,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "mangathemesia",
+    "settings": {}
+  },
+  {
+    "id": "en.artlapsa",
+    "name": "Art Lapsa",
+    "lang": "en",
+    "base_url": "https://artlapsa.com",
+    "version_code": 9,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "keyoapp",
+    "settings": {}
+  },
+  {
+    "id": "en.asmotoon",
+    "name": "Asmodeus Scans",
+    "lang": "en",
+    "base_url": "https://asmotoon.com",
+    "version_code": 7,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "keyoapp",
+    "settings": {}
+  },
+  {
+    "id": "en.asterscans",
+    "name": "Aster Scans",
+    "lang": "en",
+    "base_url": "https://asterscans.com",
+    "version_code": 0,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "mangathemesia",
+    "settings": {}
+  },
+  {
+    "id": "en.athreascans",
+    "name": "Athrea Scans",
+    "lang": "en",
+    "base_url": "https://athreascans.com",
+    "version_code": 4,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "mangathemesia",
+    "settings": {}
+  },
+  {
+    "id": "en.battleinfivesecondsaftermeeting",
+    "name": "Battle In 5 Seconds After Meeting",
+    "lang": "en",
+    "base_url": "https://www.deatte5.com",
+    "version_code": 1,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "madara",
+    "settings": {}
+  },
+  {
+    "id": "en.boratscans",
+    "name": "Borat Scans",
+    "lang": "en",
+    "base_url": "https://boratscans.com",
+    "version_code": 0,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "madara",
+    "settings": {}
+  },
+  {
+    "id": "en.brainrotcomics",
+    "name": "BrainRotComics",
+    "lang": "en",
+    "base_url": "https://brainrotcomics.com",
+    "version_code": 3,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "madara",
+    "settings": {}
+  },
+  {
+    "id": "en.bunmanga",
+    "name": "Bun Manga",
+    "lang": "en",
+    "base_url": "https://bunmanga.com",
+    "version_code": 1,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "madara",
+    "settings": {}
+  },
+  {
+    "id": "en.cocomic",
+    "name": "Cocomic",
+    "lang": "en",
+    "base_url": "https://cocomic.co",
+    "version_code": 3,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "madara",
+    "settings": {}
+  },
+  {
+    "id": "en.comicasura",
+    "name": "Comic Asura",
+    "lang": "en",
+    "base_url": "https://comicasura.net",
+    "version_code": 5,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "mangathemesia",
+    "settings": {}
+  },
+  {
+    "id": "en.dankefurslesen",
+    "name": "Danke fürs Lesen",
+    "lang": "en",
+    "base_url": "https://danke.moe",
+    "version_code": 0,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "guya",
+    "settings": {}
+  },
+  {
+    "id": "en.decadencescans",
+    "name": "Decadence Scans",
+    "lang": "en",
+    "base_url": "https://reader.decadencescans.com",
+    "version_code": 2,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "madara",
+    "settings": {}
+  },
+  {
+    "id": "en.dragontea",
+    "name": "DragonTea",
+    "lang": "en",
+    "base_url": "https://dragontea.ink",
+    "version_code": 5,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "madara",
+    "settings": {
+      "manga_sub_string": "novel"
+    }
+  },
+  {
+    "id": "en.erosscans",
+    "name": "Scythe Scans",
+    "lang": "en",
+    "base_url": "https://scythescans.com",
+    "version_code": 10,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "mangathemesia",
+    "settings": {}
+  },
+  {
+    "id": "en.evascans",
+    "name": "Eva Scans",
+    "lang": "en",
+    "base_url": "https://evascans.net",
+    "version_code": 5,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "mangathemesia",
+    "settings": {
+      "manga_url_directory": "series"
+    }
+  },
+  {
+    "id": "en.frierenonline",
+    "name": "Frieren Online",
+    "lang": "en",
+    "base_url": "https://www.frieren.online",
+    "version_code": 0,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "madara",
+    "settings": {}
+  },
+  {
+    "id": "en.gakamangas",
+    "name": "GakaMangas",
+    "lang": "en",
+    "base_url": "https://gakamangas.com",
+    "version_code": 0,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "madara",
+    "settings": {}
+  },
+  {
+    "id": "en.galaxydegenscans",
+    "name": "GalaxyDegenScans",
+    "lang": "en",
+    "base_url": "https://gdscans.com",
+    "version_code": 4,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "madara",
+    "settings": {}
+  },
+  {
+    "id": "en.genztoons",
+    "name": "Genz Toons",
+    "lang": "en",
+    "base_url": "https://genztoons.net",
+    "version_code": 34,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "keyoapp",
+    "settings": {}
+  },
+  {
+    "id": "en.gourmetscans",
+    "name": "Gourmet Scans",
+    "lang": "en",
+    "base_url": "https://gourmetsupremacy.com",
+    "version_code": 0,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "madara",
+    "settings": {
+      "manga_sub_string": "project"
+    }
+  },
+  {
+    "id": "en.grimscans",
+    "name": "Grim Scans",
+    "lang": "en",
+    "base_url": "https://grimscans.com",
+    "version_code": 0,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "keyoapp",
+    "settings": {}
+  },
+  {
+    "id": "en.guya",
+    "name": "Guya",
+    "lang": "en",
+    "base_url": "https://guya.cubari.moe",
+    "version_code": 0,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "guya",
+    "settings": {}
+  },
+  {
+    "id": "en.hachirumi",
+    "name": "Hachirumi",
+    "lang": "en",
+    "base_url": "https://hachirumi.com",
+    "version_code": 0,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "guya",
+    "settings": {}
+  },
+  {
+    "id": "en.hijalascans",
+    "name": "Hijala Scans",
+    "lang": "en",
+    "base_url": "https://en-hijala.com",
+    "version_code": 0,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "iken",
+    "settings": {}
+  },
+  {
+    "id": "en.hivescans",
+    "name": "Hive Scans",
+    "lang": "en",
+    "base_url": "https://hivetoons.org",
+    "version_code": 44,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "iken",
+    "settings": {}
+  },
+  {
+    "id": "en.hunlightcomics",
+    "name": "Hunlight Comics",
+    "lang": "en",
+    "base_url": "https://hunlightcomics.com",
+    "version_code": 0,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "madara",
+    "settings": {}
+  },
+  {
+    "id": "en.kaliscanorg",
+    "name": "KaliScan.org (unoriginal)",
+    "lang": "en",
+    "base_url": "https://kaliscan.org",
+    "version_code": 0,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "madara",
+    "settings": {}
+  },
+  {
+    "id": "en.kensscan",
+    "name": "Kensscan",
+    "lang": "en",
+    "base_url": "https://kensscan.com",
+    "version_code": 1,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "madara",
+    "settings": {}
+  },
+  {
+    "id": "en.kewnscans",
+    "name": "Kewn Scans",
+    "lang": "en",
+    "base_url": "https://kewnscans.org",
+    "version_code": 1,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "keyoapp",
+    "settings": {}
+  },
+  {
+    "id": "en.kingofshojo",
+    "name": "King of Shojo",
+    "lang": "en",
+    "base_url": "https://kingofshojo.com",
+    "version_code": 0,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "mangathemesia",
+    "settings": {}
+  },
+  {
+    "id": "en.kissmangain",
+    "name": "Kissmanga.in",
+    "lang": "en",
+    "base_url": "https://kissmanga.in",
+    "version_code": 4,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "madara",
+    "settings": {
+      "manga_sub_string": "kissmanga"
+    }
+  },
+  {
+    "id": "en.kitsunedawn",
+    "name": "Kitsune Dawn",
+    "lang": "en",
+    "base_url": "https://kitsunedawn.com",
+    "version_code": 2,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "keyoapp",
+    "settings": {}
+  },
+  {
+    "id": "en.ksgroupscans",
+    "name": "KSGroupScans",
+    "lang": "en",
+    "base_url": "https://ksgroupscans.com",
+    "version_code": 0,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "madara",
+    "settings": {}
+  },
+  {
+    "id": "en.lagoonscans",
+    "name": "Lagoon Scans",
+    "lang": "en",
+    "base_url": "https://lagoonscans.com",
+    "version_code": 0,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "mangathemesia",
+    "settings": {}
+  },
+  {
+    "id": "en.lhtranslation",
+    "name": "LHTranslation",
+    "lang": "en",
+    "base_url": "https://lhtranslation.net",
+    "version_code": 1,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "madara",
+    "settings": {}
+  },
+  {
+    "id": "en.lilymanga",
+    "name": "Lily Manga",
+    "lang": "en",
+    "base_url": "https://lilymanga.net",
+    "version_code": 7,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "madara",
+    "settings": {
+      "manga_sub_string": "gl"
+    }
+  },
+  {
+    "id": "en.linkmanga",
+    "name": "LinkManga",
+    "lang": "en",
+    "base_url": "https://linkmanga.com",
+    "version_code": 0,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "madara",
+    "settings": {}
+  },
+  {
+    "id": "en.lovesjanescans",
+    "name": "Lovesjane Scans",
+    "lang": "en",
+    "base_url": "https://lovesjane.site",
+    "version_code": 1,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "madara",
+    "settings": {}
+  },
+  {
+    "id": "en.madaradex",
+    "name": "MadaraDex",
+    "lang": "en",
+    "base_url": "https://madaradex.org",
+    "version_code": 11,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "madara",
+    "settings": {
+      "manga_sub_string": "all"
+    }
+  },
+  {
+    "id": "en.madarascans",
+    "name": "Madara Scans",
+    "lang": "en",
+    "base_url": "https://madarascans.net",
+    "version_code": 5,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "mangathemesia",
+    "settings": {
+      "manga_url_directory": "series"
+    }
+  },
+  {
+    "id": "en.magusmanga",
+    "name": "Magus Manga",
+    "lang": "en",
+    "base_url": "https://magustoon.org",
+    "version_code": 46,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "iken",
+    "settings": {}
+  },
+  {
+    "id": "en.mangadistrict",
+    "name": "Manga District",
+    "lang": "en",
+    "base_url": "https://mangadistrict.com",
+    "version_code": 19,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "madara",
+    "settings": {
+      "manga_sub_string": "series"
+    }
+  },
+  {
+    "id": "en.mangaeclipse",
+    "name": "Manga Eclipse",
+    "lang": "en",
+    "base_url": "https://mangaeclipse.com",
+    "version_code": 0,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "madara",
+    "settings": {}
+  },
+  {
+    "id": "en.mangagg",
+    "name": "MangaGG",
+    "lang": "en",
+    "base_url": "https://mangagg.com",
+    "version_code": 4,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "madara",
+    "settings": {
+      "manga_sub_string": "comic"
+    }
+  },
+  {
+    "id": "en.mangaowlio",
+    "name": "MangaOwl.io (unoriginal)",
+    "lang": "en",
+    "base_url": "https://mangaowl.io",
+    "version_code": 1,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "madara",
+    "settings": {
+      "manga_sub_string": "read-1"
+    }
+  },
+  {
+    "id": "en.mangareadorg",
+    "name": "MangaRead.org",
+    "lang": "en",
+    "base_url": "https://www.mangaread.org",
+    "version_code": 3,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "madara",
+    "settings": {}
+  },
+  {
+    "id": "en.mangasushi",
+    "name": "Mangasushi",
+    "lang": "en",
+    "base_url": "https://mangasushi.org",
+    "version_code": 3,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "madara",
+    "settings": {}
+  },
+  {
+    "id": "en.mangatrend",
+    "name": "Manga Trend",
+    "lang": "en",
+    "base_url": "https://mangatrend.org",
+    "version_code": 0,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "mangathemesia",
+    "settings": {}
+  },
+  {
+    "id": "en.manhuahot",
+    "name": "ManhuaHot",
+    "lang": "en",
+    "base_url": "https://manhuahot.com",
+    "version_code": 0,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "madara",
+    "settings": {}
+  },
+  {
+    "id": "en.manhuanext",
+    "name": "Manhuanext",
+    "lang": "en",
+    "base_url": "https://manhuanext.com",
+    "version_code": 1,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "madara",
+    "settings": {}
+  },
+  {
+    "id": "en.manhuaplus",
+    "name": "Manhua Plus",
+    "lang": "en",
+    "base_url": "https://manhuaplus.com",
+    "version_code": 8,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "madara",
+    "settings": {}
+  },
+  {
+    "id": "en.manhuaus",
+    "name": "ManhuaUS",
+    "lang": "en",
+    "base_url": "https://manhuaus.com",
+    "version_code": 5,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "madara",
+    "settings": {}
+  },
+  {
+    "id": "en.manhwareads",
+    "name": "Manhwa Reads",
+    "lang": "en",
+    "base_url": "https://manhwareads.com",
+    "version_code": 0,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "madara",
+    "settings": {}
+  },
+  {
+    "id": "en.manhwatoon",
+    "name": "Manhwa Toon",
+    "lang": "en",
+    "base_url": "https://www.manhwatoon.com",
+    "version_code": 3,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "madara",
+    "settings": {
+      "manga_sub_string": "manhwa"
+    }
+  },
+  {
+    "id": "en.manhwatop",
+    "name": "Manhwatop",
+    "lang": "en",
+    "base_url": "https://manhwatop.com",
+    "version_code": 2,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "madara",
+    "settings": {}
+  },
+  {
+    "id": "en.meitoon",
+    "name": "MeiToon",
+    "lang": "en",
+    "base_url": "https://meitoon.org",
+    "version_code": 0,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "keyoapp",
+    "settings": {}
+  },
+  {
+    "id": "en.mistscans",
+    "name": "Mist Scans",
+    "lang": "en",
+    "base_url": "https://mistscans.to",
+    "version_code": 5,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "keyoapp",
+    "settings": {}
+  },
+  {
+    "id": "en.murimscan",
+    "name": "MurimScan",
+    "lang": "en",
+    "base_url": "https://www.murimscans.site",
+    "version_code": 37,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "zeistmanga",
+    "settings": {}
+  },
+  {
+    "id": "en.nyanukafe",
+    "name": "Nyanu Kafe",
+    "lang": "en",
+    "base_url": "https://nyanukafe.com",
+    "version_code": 2,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "keyoapp",
+    "settings": {}
+  },
+  {
+    "id": "en.nyxscans",
+    "name": "Nyx Scans",
+    "lang": "en",
+    "base_url": "https://nyxscans.com",
+    "version_code": 4,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "iken",
+    "settings": {}
+  },
+  {
+    "id": "en.orionscans",
+    "name": "Orion Scans",
+    "lang": "en",
+    "base_url": "https://orion-scans.com",
+    "version_code": 0,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "iken",
+    "settings": {}
+  },
+  {
+    "id": "en.rackus",
+    "name": "Rackus",
+    "lang": "en",
+    "base_url": "https://rackusreads.com",
+    "version_code": 7,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "mangathemesia",
+    "settings": {}
+  },
+  {
+    "id": "en.ragescans",
+    "name": "Rage Scans",
+    "lang": "en",
+    "base_url": "https://ragescans.com",
+    "version_code": 3,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "mangathemesia",
+    "settings": {}
+  },
+  {
+    "id": "en.ravenscans",
+    "name": "Raven Scans",
+    "lang": "en",
+    "base_url": "https://ravenscans.org",
+    "version_code": 5,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "mangathemesia",
+    "settings": {
+      "manga_url_directory": "manga"
+    }
+  },
+  {
+    "id": "en.readattackontitanshingekinokyojinmanga",
+    "name": "Read Attack on Titan Shingeki no Kyojin Manga",
+    "lang": "en",
+    "base_url": "https://ww12.readsnk.com",
+    "version_code": 0,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "mangacatalog",
+    "settings": {}
+  },
+  {
+    "id": "en.readberserkmanga",
+    "name": "Read Berserk Manga",
+    "lang": "en",
+    "base_url": "https://readberserk.com",
+    "version_code": 0,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "mangacatalog",
+    "settings": {}
+  },
+  {
+    "id": "en.readblackclovermangaonline",
+    "name": "Read Black Clover Manga Online",
+    "lang": "en",
+    "base_url": "https://ww10.readblackclover.com",
+    "version_code": 0,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "mangacatalog",
+    "settings": {}
+  },
+  {
+    "id": "en.readbleachmangaonline",
+    "name": "Read Bleach Manga Online",
+    "lang": "en",
+    "base_url": "https://ww7.readbleachmanga.com",
+    "version_code": 0,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "mangacatalog",
+    "settings": {}
+  },
+  {
+    "id": "en.readbluelockmangaonline",
+    "name": "Read Blue Lock Manga Online",
+    "lang": "en",
+    "base_url": "https://ww3.bluelockread.com",
+    "version_code": 0,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "mangacatalog",
+    "settings": {}
+  },
+  {
+    "id": "en.readcomicsonline",
+    "name": "Read Comics Online",
+    "lang": "en",
+    "base_url": "https://readcomicsonline.ru",
+    "version_code": 3,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "mmrcms",
+    "settings": {}
+  },
+  {
+    "id": "en.readfairytailedenszeromangaonline",
+    "name": "Read Fairy Tail & Edens Zero Manga Online",
+    "lang": "en",
+    "base_url": "https://ww9.readfairytail.com",
+    "version_code": 0,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "mangacatalog",
+    "settings": {}
+  },
+  {
+    "id": "en.readichithewitchmangaonline",
+    "name": "Read Ichi the Witch Manga Online",
+    "lang": "en",
+    "base_url": "https://ww2.readichithewitch.com",
+    "version_code": 0,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "mangacatalog",
+    "settings": {}
+  },
+  {
+    "id": "en.readjujutsukaisenmangaonline",
+    "name": "Read Jujutsu Kaisen Manga Online",
+    "lang": "en",
+    "base_url": "https://ww6.readjujutsukaisen.com",
+    "version_code": 0,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "mangacatalog",
+    "settings": {}
+  },
+  {
+    "id": "en.readkagurabachimangaonline",
+    "name": "Read Kagurabachi Manga Online",
+    "lang": "en",
+    "base_url": "https://ww2.readkagurabachimanga.com",
+    "version_code": 0,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "mangacatalog",
+    "settings": {}
+  },
+  {
+    "id": "en.readkingdommangaonline",
+    "name": "Read Kingdom Manga Online",
+    "lang": "en",
+    "base_url": "https://ww6.readkingdom.com",
+    "version_code": 0,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "mangacatalog",
+    "settings": {}
+  },
+  {
+    "id": "en.readnanatsunotaizai7deadlysinsmangaonline",
+    "name": "Read Nanatsu no Taizai 7 Deadly Sins Manga Online",
+    "lang": "en",
+    "base_url": "https://ww8.read7deadlysins.com",
+    "version_code": 0,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "mangacatalog",
+    "settings": {}
+  },
+  {
+    "id": "en.readonepiecemangaonline",
+    "name": "Read One Piece Manga Online",
+    "lang": "en",
+    "base_url": "https://ww13.readonepiece.com",
+    "version_code": 0,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "mangacatalog",
+    "settings": {}
+  },
+  {
+    "id": "en.readonepunchmanmangaonlinetwo",
+    "name": "Read One-Punch Man Manga Online",
+    "lang": "en",
+    "base_url": "https://ww7.readopm.com",
+    "version_code": 0,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "mangacatalog",
+    "settings": {}
+  },
+  {
+    "id": "en.readsakamotodaysmangaonline",
+    "name": "Read Sakamoto Days Manga Online",
+    "lang": "en",
+    "base_url": "https://ww2.readsakadays.com",
+    "version_code": 0,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "mangacatalog",
+    "settings": {}
+  },
+  {
+    "id": "en.readsololevelingmangamanhwaonline",
+    "name": "Read Solo Leveling Manga Manhwa Online",
+    "lang": "en",
+    "base_url": "https://ww4.readsololeveling.org",
+    "version_code": 0,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "mangacatalog",
+    "settings": {}
+  },
+  {
+    "id": "en.readtokyoghoulretokyoghoulmangaonline",
+    "name": "Read Tokyo Ghoul Re & Tokyo Ghoul Manga Online",
+    "lang": "en",
+    "base_url": "https://ww12.tokyoghoulre.com",
+    "version_code": 0,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "mangacatalog",
+    "settings": {}
+  },
+  {
+    "id": "en.ritharscans",
+    "name": "RitharScans",
+    "lang": "en",
+    "base_url": "https://ritharscans.com",
+    "version_code": 7,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "keyoapp",
+    "settings": {}
+  },
+  {
+    "id": "en.rizzcomic",
+    "name": "Rizz Comic",
+    "lang": "en",
+    "base_url": "https://rizzfables.com",
+    "version_code": 17,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "mangathemesia",
+    "settings": {
+      "manga_url_directory": "series"
+    }
+  },
+  {
+    "id": "en.rokaricomics",
+    "name": "RokariComics",
+    "lang": "en",
+    "base_url": "https://rokaricomics.com",
+    "version_code": 5,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "mangathemesia",
+    "settings": {}
+  },
+  {
+    "id": "en.s2manga",
+    "name": "S2Manga",
+    "lang": "en",
+    "base_url": "https://s2read.com",
+    "version_code": 5,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "madara",
+    "settings": {}
+  },
+  {
+    "id": "en.sanascans",
+    "name": "Sana Scans",
+    "lang": "en",
+    "base_url": "https://sanascans.com",
+    "version_code": 0,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "iken",
+    "settings": {}
+  },
+  {
+    "id": "en.setsuscans",
+    "name": "Setsu Scans",
+    "lang": "en",
+    "base_url": "https://setsuscans.com",
+    "version_code": 4,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "madara",
+    "settings": {}
+  },
+  {
+    "id": "en.sirenscans",
+    "name": "Siren Scans",
+    "lang": "en",
+    "base_url": "https://sirenscans.net",
+    "version_code": 4,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "keyoapp",
+    "settings": {}
+  },
+  {
+    "id": "en.sleepytranslations",
+    "name": "Sleepy Translations",
+    "lang": "en",
+    "base_url": "https://sleepytranslations.com",
+    "version_code": 1,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "madara",
+    "settings": {}
+  },
+  {
+    "id": "en.thunderscans",
+    "name": "Thunder Scans",
+    "lang": "en",
+    "base_url": "https://en-thunderscans.com",
+    "version_code": 1,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "mangathemesia",
+    "settings": {
+      "manga_url_directory": "comics"
+    }
+  },
+  {
+    "id": "en.timelesstoons",
+    "name": "TimelessToons",
+    "lang": "en",
+    "base_url": "https://timelesstoons.net",
+    "version_code": 2,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "keyoapp",
+    "settings": {}
+  },
+  {
+    "id": "en.toongod",
+    "name": "ToonGod",
+    "lang": "en",
+    "base_url": "https://www.toongod.org",
+    "version_code": 5,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "madara",
+    "settings": {
+      "manga_sub_string": "webtoons"
+    }
+  },
+  {
+    "id": "en.toonily",
+    "name": "Toonily",
+    "lang": "en",
+    "base_url": "https://toonily.com",
+    "version_code": 19,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "madara",
+    "settings": {
+      "manga_sub_string": "serie"
+    }
+  },
+  {
+    "id": "en.toonizy",
+    "name": "Toonizy",
+    "lang": "en",
+    "base_url": "https://toonizy.com",
+    "version_code": 1,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "madara",
+    "settings": {
+      "manga_sub_string": "webtoon"
+    }
+  },
+  {
+    "id": "en.topmanhua",
+    "name": "Top Manhua",
+    "lang": "en",
+    "base_url": "https://mangatop.org",
+    "version_code": 7,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "madara",
+    "settings": {
+      "manga_sub_string": "series"
+    }
+  },
+  {
+    "id": "en.topmanhuafan",
+    "name": "TopManhua.fan",
+    "lang": "en",
+    "base_url": "https://www.topmanhua.fan",
+    "version_code": 1,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "madara",
+    "settings": {
+      "manga_sub_string": "manhua"
+    }
+  },
+  {
+    "id": "en.towerofgodmangaonline",
+    "name": "Tower Of God Manga Online",
+    "lang": "en",
+    "base_url": "https://w85.thetowerofgod.com",
+    "version_code": 1,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "mangacatalog",
+    "settings": {}
+  },
+  {
+    "id": "en.tritiniascans",
+    "name": "TritiniaScans",
+    "lang": "en",
+    "base_url": "https://tritinia.org",
+    "version_code": 4,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "madara",
+    "settings": {}
+  },
+  {
+    "id": "en.violetscans",
+    "name": "Violet Scans",
+    "lang": "en",
+    "base_url": "https://violetmanga.com",
+    "version_code": 6,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "mangathemesia",
+    "settings": {
+      "manga_url_directory": "comics"
+    }
+  },
+  {
+    "id": "en.vortexscans",
+    "name": "Vortex Scans",
+    "lang": "en",
+    "base_url": "https://vortexscans.org",
+    "version_code": 62,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "iken",
+    "settings": {}
+  },
+  {
+    "id": "en.wearehunger",
+    "name": "KokoMangas",
+    "lang": "en",
+    "base_url": "https://kokomangas.com",
+    "version_code": 2,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "madara",
+    "settings": {}
+  },
+  {
+    "id": "en.webtoonxyz",
+    "name": "WebtoonXYZ",
+    "lang": "en",
+    "base_url": "https://www.webtoon.xyz",
+    "version_code": 4,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "madara",
+    "settings": {
+      "manga_sub_string": "read"
+    }
+  },
+  {
+    "id": "en.writerscans",
+    "name": "Writer Scans",
+    "lang": "en",
+    "base_url": "https://writerscans.com",
+    "version_code": 0,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "keyoapp",
+    "settings": {}
+  },
+  {
+    "id": "en.yakshacomics",
+    "name": "YakshaComics",
+    "lang": "en",
+    "base_url": "https://yakshacomics.com",
+    "version_code": 3,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "madara",
+    "settings": {}
+  },
+  {
+    "id": "en.yaoiscan",
+    "name": "YaoiScan",
+    "lang": "en",
+    "base_url": "https://yaoiscan.com",
+    "version_code": 0,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "madara",
+    "settings": {}
+  },
+  {
+    "id": "en.zazamanga",
+    "name": "Zazamanga",
+    "lang": "en",
+    "base_url": "https://www.zazamanga.com",
+    "version_code": 4,
+    "version": "0.1.0",
+    "nsfw": false,
+    "template": "madara",
+    "settings": {}
+  }
+]

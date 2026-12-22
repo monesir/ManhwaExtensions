@@ -1,0 +1,17 @@
+[package]
+name = "manhwa-ext-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "CLI tool to inspect, test, and index Rust WASM manhwa extensions"
+
+[[bin]]
+name = "manhwa-ext"
+path = "src/main.rs"
+
+[dependencies]
+manhwa-ext-sdk = { path = "../ext-sdk" }
+manhwa-ext-host = { path = "../ext-host" }
+clap.workspace = true
+serde.workspace = true
+serde_json.workspace = true

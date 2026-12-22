@@ -1,0 +1,16 @@
+[package]
+name = "manhwa-ext-host"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Lightweight local wasmi runtime and repo manager for Rust WASM manhwa extensions"
+
+[dependencies]
+manhwa-ext-sdk = { path = "../ext-sdk" }
+wasmi.workspace = true
+reqwest.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+sha2.workspace = true
+hex.workspace = true

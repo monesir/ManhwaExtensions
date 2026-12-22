@@ -1,0 +1,13 @@
+[package]
+name = "manhwa-ext-multisrc"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Reusable Keiyoushi-style multisrc templates (Madara, MangaThemesia, Iken, ZeistManga, MMRCMS)"
+
+[dependencies]
+manhwa-ext-sdk = { path = "../ext-sdk" }
+scraper.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+url.workspace = true

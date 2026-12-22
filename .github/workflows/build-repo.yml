@@ -1,0 +1,43 @@
+name: Build WASM Extensions Repo
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  workflow_call:
+
+permissions:
+  contents: write
+
+jobs:
+  build-repo:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install Rust + wasm32 target
+        uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: wasm32-unknown-unknown
+
+      - name: Build all template + standalone WASM extensions and generate index
+        run: bash scripts/build_all.sh
+
+      - name: Filter live-verified and Cloudflare indexes
+        run: |
+          test -f catalog/test_results.txt
+          PYTHONIOENCODING=utf-8 python3 scripts/filter_live_index.py dist catalog/test_results.txt
+
+      - name: Verify SHA-256 integrity of every published index
+        run: |
+          ./target/release/manhwa-ext verify --index dist/all.min.json --dist-dir dist
+          ./target/release/manhwa-ext verify --index dist/index.min.json --dist-dir dist
+          ./target/release/manhwa-ext verify --index dist/cloudflare.min.json --dist-dir dist
+
+      - name: Publish to repo branch
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_branch: repo
+          publish_dir: ./dist
+          keep_files: false

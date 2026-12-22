@@ -1,0 +1,84 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/ext-sdk",
+    "crates/multisrc",
+    "crates/ext-host",
+    "crates/ext-cli",
+    "templates/tpl-guya",
+    "templates/tpl-iken",
+    "templates/tpl-keyoapp",
+    "templates/tpl-madara",
+    "templates/tpl-mangacatalog",
+    "templates/tpl-mangathemesia",
+    "templates/tpl-mmrcms",
+    "templates/tpl-zeistmanga",
+    "sources/ar/alkhariqun",
+    "sources/ar/anyonemanga",
+    "sources/ar/areamanga",
+    "sources/ar/ariatoon",
+    "sources/ar/azora",
+    "sources/ar/comicsgate",
+    "sources/ar/comicverse",
+    "sources/ar/despairmanga",
+    "sources/ar/detectiveconanar",
+    "sources/ar/eshadow",
+    "sources/ar/hijala",
+    "sources/ar/hizomanga",
+    "sources/ar/lavascans",
+    "sources/ar/lonertranslations",
+    "sources/ar/manga3asq",
+    "sources/ar/mangaailand",
+    "sources/ar/mangaar",
+    "sources/ar/mangadar",
+    "sources/ar/mangalek",
+    "sources/ar/mangalink",
+    "sources/ar/mangalionz",
+    "sources/ar/mangaorigin",
+    "sources/ar/mangaspark",
+    "sources/ar/mangastarz",
+    "sources/ar/mangaswat",
+    "sources/ar/mangatales",
+    "sources/ar/mangatik",
+    "sources/ar/mangatime",
+    "sources/ar/mangatuk",
+    "sources/ar/manhatok",
+    "sources/ar/murim",
+    "sources/ar/nijitranslations",
+    "sources/ar/oduto",
+    "sources/ar/onma",
+    "sources/ar/reuomanga",
+    "sources/ar/rocksmanga",
+    "sources/ar/teamx",
+    "sources/ar/xsanomanga",
+    "sources/ar/yokai",
+    "sources/en/asurascans",
+    "sources/en/flamecomics",
+    "sources/en/vortexscans",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "Apache-2.0"
+
+[workspace.dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+scraper = "0.23"
+url = "2"
+thiserror = "2"
+wasmi = "0.44"
+reqwest = { version = "0.12", default-features = false, features = ["blocking", "rustls-tls", "gzip", "brotli", "deflate", "cookies"] }
+clap = { version = "4", features = ["derive"] }
+sha2 = "0.10"
+hex = "0.4"
+aes = "0.8"
+cbc = "0.1"
+base64 = "0.22"
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+strip = true

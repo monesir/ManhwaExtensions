@@ -1,0 +1,12 @@
+[package]
+name = "manhwa-ext-sdk"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Core SDK, traits, HTML helpers, and WASM ABI for local Rust manhwa extensions"
+
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true
+scraper.workspace = true
+url.workspace = true

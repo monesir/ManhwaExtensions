@@ -1,0 +1,14 @@
+[package]
+name = "ext-ar-mangaswat"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+manhwa-ext-sdk = { path = "../../../crates/ext-sdk" }
+serde.workspace = true
+serde_json.workspace = true
+url.workspace = true
